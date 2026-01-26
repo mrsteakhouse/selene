@@ -1,0 +1,30 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Program selene: default",
+            "type": "mplab-core-da",
+            "request": "launch",
+            "project": "selene",
+            "configuration": "default",
+            "noDebug": true,
+            "preLaunchTask": "selene: default - Full Build",
+            "program": "/home/fobbe/dev/selene/selene/build.hex",
+            "extraDebugFiles": [
+                "/home/fobbe/dev/selene/selene/build.elf"
+            ],
+            "programFiles": [
+                "/home/fobbe/dev/selene/selene/build.elf",
+                "/home/fobbe/dev/selene/selene/build.hex",
+            ],
+            "properties": {
+                "programoptions.pgmentry.voltage": "low",
+                "poweroptions.powerenable": "true",
+                "voltagevalue": "3.3"
+            }
+        }
+    ]
+}
