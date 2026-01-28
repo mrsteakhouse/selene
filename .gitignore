@@ -60,11 +60,23 @@ dkms.conf
 *.dwo
 
 _build/
-cmake/
 
 .direnv/
 
 .vscode/*-local.json
+
+# MPLab
+.generated_files/
+build/
+dist/
+nbproject/
+Makefile*
+Package-*
+private/
+!cmake/**/user.cmake
+cmake/**/.generated/*
+cmake/**/CMake*
+out/
 
 # For PCBs designed using KiCad: https://www.kicad.org/
 # Format documentation: https://kicad.org/help/file-formats/
