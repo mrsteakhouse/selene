@@ -12,13 +12,13 @@
             "configuration": "default",
             "noDebug": true,
             "preLaunchTask": "selene: default - Full Build",
-            "program": "/home/fobbe/dev/selene/selene/build.hex",
+            "program": "/home/fobbe/dev/selene/build.hex",
             "extraDebugFiles": [
-                "/home/fobbe/dev/selene/selene/build.elf"
+                "/home/fobbe/dev/selene/build.elf"
             ],
             "programFiles": [
-                "/home/fobbe/dev/selene/selene/build.elf",
-                "/home/fobbe/dev/selene/selene/build.hex",
+                "/home/fobbe/dev/selene/build.elf",
+                "/home/fobbe/dev/selene/build.hex",
             ],
             "properties": {
                 "programoptions.pgmentry.voltage": "low",
