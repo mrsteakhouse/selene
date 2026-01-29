@@ -8,8 +8,11 @@
 #include "animation.h"
 #include "config.h"
 
+#include <builtins.h>
 #include <stdint.h>
 #include <xc.h>
+
+#define LENGTH(x)  (sizeof(x) / sizeof((x)[0]))
 
 #define NUM_LEDS 72
 #define NUM_PINS 9
@@ -84,20 +87,12 @@ const LedMap ledMap[NUM_LEDS] = {
     {5, 8}, {7, 5}, {2, 0}, {1, 2}, {4, 1}, {3, 4}, {6, 3}, {5, 6}, {8, 5},
     {7, 8}, {1, 0}, {2, 1}, {3, 2}, {4, 3}, {5, 4}, {6, 5}, {7, 6}, {8, 7}};
 
-const uint8_t planeRepeat[PLANES] = {
-    1,
-    2,
-    4,
-    8
-};
-
-volatile int numFrames = ALL_ON_FRAMES;
+volatile uint8_t numFrames = 1;
 volatile const Animation_t *currentAnim = &ALL_ON_ANIM;
 
 volatile uint8_t isrLedCounter = 0;
-volatile uint8_t planeIndex = 0;
 volatile uint8_t frameIndex = 0;
-volatile uint8_t planeTick = 0;
+volatile uint8_t frameTick = 0;
 
 void __interrupt(irq(TMR0)) ISR_Handler(void) {
   PIR3bits.TMR0IF = 0;
@@ -113,7 +108,7 @@ void __interrupt(irq(TMR0)) ISR_Handler(void) {
   uint8_t row = led / LEDS_PER_ROW;
   uint8_t bit = led % LEDS_PER_ROW;
 
-  uint8_t rowByte = (*currentAnim)[frameIndex][planeIndex][row];
+  uint8_t rowByte = (*currentAnim)[frameIndex][row];
 
   if (rowByte & (1 << bit)) {
     LedMap m = ledMap[led];
@@ -125,24 +120,21 @@ void __interrupt(irq(TMR0)) ISR_Handler(void) {
 
   if (++isrLedCounter >= NUM_LEDS) {
     isrLedCounter = 0;
-    if (++planeTick >= planeRepeat[planeIndex]) {
-      planeTick = 0;
-      if (++planeIndex >= PLANES) {
-        planeIndex = 0;
-        frameIndex = (frameIndex + 1) % numFrames;
-      }
+    if (++frameTick >= 8) {
+      frameTick = 0;
+      frameIndex = (frameIndex + 1) % numFrames;
     }
   }
 }
 
-void setAnimation(const Animation_t *anim, uint8_t frames) {
+void setAnimation(const AnimationData_t *anim) {
   INTCON0bits.GIE = 0;
-  currentAnim = anim;
-  numFrames = frames;
+  currentAnim = anim->animation;
+  numFrames = anim->length;
 
   isrLedCounter = 0;
+  frameTick = 0;
   frameIndex = 0;
-  planeIndex = 0;
 
   INTCON0bits.GIE = 1;
 }
@@ -157,10 +149,23 @@ int main() {
 
   T0CON0bits.EN = 1;
   T0CON1bits.CS = 0b010;    // FOSC/4 = 16MHz
-  T0CON1bits.CKPS = 0b0010; // 1:4 Prescaler = 4MHz
+  T0CON1bits.CKPS = 0b0011; // 1:4 Prescaler = 4MHz
   PIE3bits.TMR0IE = 1;
   INTCON0bits.GIE = 1;
 
+  uint8_t animationIndex = 0;
+  AnimationData_t const *animations[] = {
+    &ALL_ON,
+    &STRIPES,
+    &STRIPES_AND_BACK,
+    &SPARKLES,
+    &METEOR,
+    &MERRY_GO_ROUND,
+  };
+
   while (1) {
+    __delay_ms(3000);
+    setAnimation(animations[animationIndex]);
+    animationIndex = (animationIndex + 1) % 6;
   }
 }
