@@ -59,6 +59,7 @@ const Animation_t ALL_ON_ANIM = {
     }
 };
 
+const uint8_t METEOR_ANIM_FRAMES = 16;
 const Animation_t METEOR_ANIM = {
     // --- Frame 0: Meteor 1 (Spalte 2) tritt ein ---
     {
