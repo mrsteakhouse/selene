@@ -118,3 +118,7 @@ fp-info-cache
 
 # Local project settings
 *.kicad_prl
+
+# Gerber files
+gerber/
+pcb/selene.zip

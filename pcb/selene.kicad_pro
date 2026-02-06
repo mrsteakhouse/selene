@@ -51,8 +51,47 @@
           "min_clearance": 0.5
         }
       },
-      "diff_pair_dimensions": [],
-      "drc_exclusions": [],
+      "diff_pair_dimensions": [
+        {
+          "gap": 0.0,
+          "via_gap": 0.0,
+          "width": 0.0
+        }
+      ],
+      "drc_exclusions": [
+        [
+          "unconnected_items|104600000|59400000|F.Cu|4|437330c4-6a25-4298-b208-f297cd7f48dd|5ee7c4ad-c5bc-42d0-b5ea-b1cf48a272d3",
+          ""
+        ],
+        [
+          "unconnected_items|104600000|76900000|F.Cu|4|44a4414d-112d-4152-a330-04e95274ab35|7c824d46-03c3-46a2-aa02-22fd59a668ef",
+          ""
+        ],
+        [
+          "unconnected_items|110207500|61900000|F.Cu|4|d41ae8b4-69bb-4c1e-9652-3be8a65b86f7|522e4290-a48f-48df-af90-dfd0ae093fec",
+          ""
+        ],
+        [
+          "unconnected_items|118650000|76900000|F.Cu|4|08f2ed7b-2312-49e9-bc3a-6b04bdb75d14|060b66da-e0c0-4da6-adb9-315f415c659d",
+          ""
+        ],
+        [
+          "unconnected_items|124218214|61900000|F.Cu|4|fe650118-3cfa-4c17-80b3-78ac9176e78c|4dfddb34-6b86-405e-b7ef-e473c37a8494",
+          ""
+        ],
+        [
+          "unconnected_items|124807500|79400000|F.Cu|4|e63a18df-2d18-4d74-9e4f-b429eb9f8ef6|b960be6e-e393-40e2-9496-658951e84c5d",
+          ""
+        ],
+        [
+          "unconnected_items|130395000|66900000|F.Cu|4|8821d51a-02c0-4483-8a92-cd27205a95b3|fb6b7efd-e8d1-431f-8455-b72b350a088a",
+          ""
+        ],
+        [
+          "unconnected_items|130395000|69400000|F.Cu|4|fc92d84c-5249-4369-8bb2-27294e8e3e42|c4eb1bb5-16f4-4c1f-8a58-2cc98b000fad",
+          ""
+        ]
+      ],
       "meta": {
         "version": 2
       },
@@ -117,11 +156,11 @@
       },
       "rules": {
         "max_error": 0.005,
-        "min_clearance": 0.0,
+        "min_clearance": 0.1,
         "min_connection": 0.0,
-        "min_copper_edge_clearance": 0.5,
+        "min_copper_edge_clearance": 0.2,
         "min_groove_width": 0.0,
-        "min_hole_clearance": 0.25,
+        "min_hole_clearance": 0.2,
         "min_hole_to_hole": 0.25,
         "min_microvia_diameter": 0.2,
         "min_microvia_drill": 0.1,
@@ -129,10 +168,10 @@
         "min_silk_clearance": 0.0,
         "min_text_height": 0.8,
         "min_text_thickness": 0.08,
-        "min_through_hole_diameter": 0.3,
-        "min_track_width": 0.0,
+        "min_through_hole_diameter": 0.2,
+        "min_track_width": 0.1,
         "min_via_annular_width": 0.1,
-        "min_via_diameter": 0.5,
+        "min_via_diameter": 0.15,
         "solder_mask_to_copper_clearance": 0.0,
         "use_height_for_length_calcs": true
       },
@@ -180,7 +219,9 @@
           "td_width_to_size_filter_ratio": 0.9
         }
       ],
-      "track_widths": [],
+      "track_widths": [
+        0.0
+      ],
       "tuning_pattern_settings": {
         "diff_pair_defaults": {
           "corner_radius_percentage": 80,
@@ -207,7 +248,12 @@
           "spacing": 0.6
         }
       },
-      "via_dimensions": [],
+      "via_dimensions": [
+        {
+          "diameter": 0.0,
+          "drill": 0.0
+        }
+      ],
       "zones_allow_external_fillets": false
     },
     "ipc2581": {
@@ -475,17 +521,456 @@
         "wire_width": 6
       },
       {
+        "name": "D1_1",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 71,
+        "schematic_color": "rgba(0, 0, 0, 0.000)"
+      },
+      {
+        "line_style": 0,
+        "name": "D1_2",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 70,
+        "schematic_color": "rgba(0, 0, 0, 0.000)"
+      },
+      {
+        "line_style": 0,
+        "name": "D1_3",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 69,
+        "schematic_color": "rgba(0, 0, 0, 0.000)"
+      },
+      {
+        "line_style": 0,
+        "name": "D1_4",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 68,
+        "schematic_color": "rgba(0, 0, 0, 0.000)"
+      },
+      {
+        "line_style": 0,
+        "name": "D1_5",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 67,
+        "schematic_color": "rgba(0, 0, 0, 0.000)"
+      },
+      {
+        "line_style": 0,
+        "name": "D1_6",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 66,
+        "schematic_color": "rgba(0, 0, 0, 0.000)"
+      },
+      {
+        "line_style": 0,
+        "name": "D1_7",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 65,
+        "schematic_color": "rgba(0, 0, 0, 0.000)"
+      },
+      {
+        "line_style": 0,
+        "name": "D1_8",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 64,
+        "schematic_color": "rgba(0, 0, 0, 0.000)"
+      },
+      {
+        "name": "D2_1",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 63,
+        "schematic_color": "rgba(0, 0, 0, 0.000)"
+      },
+      {
+        "name": "D2_2",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 62,
+        "schematic_color": "rgba(0, 0, 0, 0.000)"
+      },
+      {
+        "name": "D2_3",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 61,
+        "schematic_color": "rgba(0, 0, 0, 0.000)"
+      },
+      {
+        "name": "D2_4",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 60,
+        "schematic_color": "rgba(0, 0, 0, 0.000)"
+      },
+      {
+        "name": "D2_5",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 59,
+        "schematic_color": "rgba(0, 0, 0, 0.000)"
+      },
+      {
+        "name": "D2_6",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 58,
+        "schematic_color": "rgba(0, 0, 0, 0.000)"
+      },
+      {
+        "name": "D2_7",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 57,
+        "schematic_color": "rgba(0, 0, 0, 0.000)"
+      },
+      {
+        "name": "D2_8",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 56,
+        "schematic_color": "rgba(0, 0, 0, 0.000)"
+      },
+      {
+        "name": "D3_1",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 55,
+        "schematic_color": "rgba(0, 0, 0, 0.000)"
+      },
+      {
+        "name": "D3_2",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 54,
+        "schematic_color": "rgba(0, 0, 0, 0.000)"
+      },
+      {
+        "name": "D3_3",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 53,
+        "schematic_color": "rgba(0, 0, 0, 0.000)"
+      },
+      {
+        "name": "D3_4",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 52,
+        "schematic_color": "rgba(0, 0, 0, 0.000)"
+      },
+      {
+        "name": "D3_5",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 51,
+        "schematic_color": "rgba(0, 0, 0, 0.000)"
+      },
+      {
+        "name": "D3_6",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 50,
+        "schematic_color": "rgba(0, 0, 0, 0.000)"
+      },
+      {
+        "name": "D3_7",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 49,
+        "schematic_color": "rgba(0, 0, 0, 0.000)"
+      },
+      {
+        "name": "D3_8",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 48,
+        "schematic_color": "rgba(0, 0, 0, 0.000)"
+      },
+      {
+        "name": "D4_1",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 47,
+        "schematic_color": "rgba(0, 0, 0, 0.000)"
+      },
+      {
+        "name": "D4_2",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 46,
+        "schematic_color": "rgba(0, 0, 0, 0.000)"
+      },
+      {
+        "name": "D4_3",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 45,
+        "schematic_color": "rgba(0, 0, 0, 0.000)"
+      },
+      {
+        "name": "D4_4",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 44,
+        "schematic_color": "rgba(0, 0, 0, 0.000)"
+      },
+      {
+        "name": "D4_5",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 43,
+        "schematic_color": "rgba(0, 0, 0, 0.000)"
+      },
+      {
+        "name": "D4_6",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 42,
+        "schematic_color": "rgba(0, 0, 0, 0.000)"
+      },
+      {
+        "name": "D4_7",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 41,
+        "schematic_color": "rgba(0, 0, 0, 0.000)"
+      },
+      {
+        "name": "D4_8",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 40,
+        "schematic_color": "rgba(0, 0, 0, 0.000)"
+      },
+      {
+        "name": "D5_1",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 39,
+        "schematic_color": "rgba(0, 0, 0, 0.000)"
+      },
+      {
+        "name": "D5_2",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 38,
+        "schematic_color": "rgba(0, 0, 0, 0.000)"
+      },
+      {
+        "name": "D5_3",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 37,
+        "schematic_color": "rgba(0, 0, 0, 0.000)"
+      },
+      {
+        "name": "D5_4",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 36,
+        "schematic_color": "rgba(0, 0, 0, 0.000)"
+      },
+      {
+        "name": "D5_5",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 35,
+        "schematic_color": "rgba(0, 0, 0, 0.000)"
+      },
+      {
+        "name": "D5_6",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 34,
+        "schematic_color": "rgba(0, 0, 0, 0.000)"
+      },
+      {
+        "name": "D5_7",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 33,
+        "schematic_color": "rgba(0, 0, 0, 0.000)"
+      },
+      {
+        "name": "D5_8",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 32,
+        "schematic_color": "rgba(0, 0, 0, 0.000)"
+      },
+      {
+        "name": "D6_1",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 31,
+        "schematic_color": "rgba(0, 0, 0, 0.000)"
+      },
+      {
+        "name": "D6_2",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 30,
+        "schematic_color": "rgba(0, 0, 0, 0.000)"
+      },
+      {
+        "name": "D6_3",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 29,
+        "schematic_color": "rgba(0, 0, 0, 0.000)"
+      },
+      {
+        "name": "D6_4",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 28,
+        "schematic_color": "rgba(0, 0, 0, 0.000)"
+      },
+      {
+        "name": "D6_5",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 27,
+        "schematic_color": "rgba(0, 0, 0, 0.000)"
+      },
+      {
+        "name": "D6_6",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 26,
+        "schematic_color": "rgba(0, 0, 0, 0.000)"
+      },
+      {
+        "name": "D6_7",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 25,
+        "schematic_color": "rgba(0, 0, 0, 0.000)"
+      },
+      {
+        "name": "D6_8",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 24,
+        "schematic_color": "rgba(0, 0, 0, 0.000)"
+      },
+      {
+        "name": "D7_1",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 23,
+        "schematic_color": "rgba(0, 0, 0, 0.000)"
+      },
+      {
+        "name": "D7_2",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 22,
+        "schematic_color": "rgba(0, 0, 0, 0.000)"
+      },
+      {
+        "name": "D7_3",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 21,
+        "schematic_color": "rgba(0, 0, 0, 0.000)"
+      },
+      {
+        "name": "D7_4",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 20,
+        "schematic_color": "rgba(0, 0, 0, 0.000)"
+      },
+      {
+        "name": "D7_5",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 19,
+        "schematic_color": "rgba(0, 0, 0, 0.000)"
+      },
+      {
+        "name": "D7_6",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 18,
+        "schematic_color": "rgba(0, 0, 0, 0.000)"
+      },
+      {
+        "name": "D7_7",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 17,
+        "schematic_color": "rgba(0, 0, 0, 0.000)"
+      },
+      {
+        "name": "D7_8",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 16,
+        "schematic_color": "rgba(0, 0, 0, 0.000)"
+      },
+      {
+        "name": "D8_1",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 15,
+        "schematic_color": "rgba(0, 0, 0, 0.000)"
+      },
+      {
+        "name": "D8_2",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 14,
+        "schematic_color": "rgba(0, 0, 0, 0.000)"
+      },
+      {
+        "name": "D8_3",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 13,
+        "schematic_color": "rgba(0, 0, 0, 0.000)"
+      },
+      {
+        "name": "D8_4",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 12,
+        "schematic_color": "rgba(0, 0, 0, 0.000)"
+      },
+      {
+        "name": "D8_5",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 11,
+        "schematic_color": "rgba(0, 0, 0, 0.000)"
+      },
+      {
+        "name": "D8_6",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 10,
+        "schematic_color": "rgba(0, 0, 0, 0.000)"
+      },
+      {
+        "name": "D8_7",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 9,
+        "schematic_color": "rgba(0, 0, 0, 0.000)"
+      },
+      {
+        "name": "D8_8",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 8,
+        "schematic_color": "rgba(0, 0, 0, 0.000)"
+      },
+      {
+        "name": "D9_1",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 7,
+        "schematic_color": "rgba(0, 0, 0, 0.000)"
+      },
+      {
+        "name": "D9_2",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 6,
+        "schematic_color": "rgba(0, 0, 0, 0.000)"
+      },
+      {
+        "name": "D9_3",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 5,
+        "schematic_color": "rgba(0, 0, 0, 0.000)"
+      },
+      {
+        "name": "D9_4",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 4,
+        "schematic_color": "rgba(0, 0, 0, 0.000)"
+      },
+      {
+        "name": "D9_5",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 3,
+        "schematic_color": "rgba(0, 0, 0, 0.000)"
+      },
+      {
+        "name": "D9_6",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 2,
+        "schematic_color": "rgba(0, 0, 0, 0.000)"
+      },
+      {
+        "name": "D9_7",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 1,
+        "schematic_color": "rgba(0, 0, 0, 0.000)"
+      },
+      {
+        "name": "D9_8",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 0,
+        "schematic_color": "rgba(0, 0, 0, 0.000)"
+      },
+      {
         "line_style": 0,
         "name": "GND",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 0,
+        "priority": 72,
         "schematic_color": "rgb(255, 34, 44)"
       },
       {
         "line_style": 0,
         "name": "VCC",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 1,
+        "priority": 73,
         "schematic_color": "rgb(0, 0, 0)"
       }
     ],
@@ -501,7 +986,7 @@
       "gencad": "",
       "idf": "",
       "netlist": "",
-      "plot": "",
+      "plot": "gerber",
       "pos_files": "",
       "specctra_dsn": "",
       "step": "",

@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "selene")(type "KiCad")(uri "${KIPRJMOD}/selene.pretty")(options "")(descr ""))
+)

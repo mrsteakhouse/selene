@@ -1,0 +1,70 @@
+(footprint "Untitled"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(property "Reference" "JP**"
+		(at 20 3 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "4bb6deb6-ce8d-4e1d-97b7-e03f97a4aa91")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "Jumper"
+		(at 20 4.5 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "0bc23c10-35bd-464b-97f9-007ad803eb77")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "8c86329a-43a6-4143-bfec-1d5262cca486")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "9d095801-d487-4fad-bdef-e1b39689ee51")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_text user "${REFERENCE}"
+		(at 20 6 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "ce0f1562-6701-47b5-9c63-eaf55ce1a67d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(embedded_fonts no)
+)

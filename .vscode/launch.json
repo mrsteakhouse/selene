@@ -23,7 +23,7 @@
             "properties": {
                 "programoptions.pgmentry.voltage": "low",
                 "poweroptions.powerenable": "true",
-                "voltagevalue": "3.3"
+                "voltagevalue": "3.0"
             }
         }
     ]
