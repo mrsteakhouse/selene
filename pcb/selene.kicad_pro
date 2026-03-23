@@ -58,40 +58,7 @@
           "width": 0.0
         }
       ],
-      "drc_exclusions": [
-        [
-          "unconnected_items|104600000|59400000|F.Cu|4|437330c4-6a25-4298-b208-f297cd7f48dd|5ee7c4ad-c5bc-42d0-b5ea-b1cf48a272d3",
-          ""
-        ],
-        [
-          "unconnected_items|104600000|76900000|F.Cu|4|44a4414d-112d-4152-a330-04e95274ab35|7c824d46-03c3-46a2-aa02-22fd59a668ef",
-          ""
-        ],
-        [
-          "unconnected_items|110207500|61900000|F.Cu|4|d41ae8b4-69bb-4c1e-9652-3be8a65b86f7|522e4290-a48f-48df-af90-dfd0ae093fec",
-          ""
-        ],
-        [
-          "unconnected_items|118650000|76900000|F.Cu|4|08f2ed7b-2312-49e9-bc3a-6b04bdb75d14|060b66da-e0c0-4da6-adb9-315f415c659d",
-          ""
-        ],
-        [
-          "unconnected_items|124218214|61900000|F.Cu|4|fe650118-3cfa-4c17-80b3-78ac9176e78c|4dfddb34-6b86-405e-b7ef-e473c37a8494",
-          ""
-        ],
-        [
-          "unconnected_items|124807500|79400000|F.Cu|4|e63a18df-2d18-4d74-9e4f-b429eb9f8ef6|b960be6e-e393-40e2-9496-658951e84c5d",
-          ""
-        ],
-        [
-          "unconnected_items|130395000|66900000|F.Cu|4|8821d51a-02c0-4483-8a92-cd27205a95b3|fb6b7efd-e8d1-431f-8455-b72b350a088a",
-          ""
-        ],
-        [
-          "unconnected_items|130395000|69400000|F.Cu|4|fc92d84c-5249-4369-8bb2-27294e8e3e42|c4eb1bb5-16f4-4c1f-8a58-2cc98b000fad",
-          ""
-        ]
-      ],
+      "drc_exclusions": [],
       "meta": {
         "version": 2
       },
@@ -170,8 +137,8 @@
         "min_text_thickness": 0.08,
         "min_through_hole_diameter": 0.2,
         "min_track_width": 0.1,
-        "min_via_annular_width": 0.1,
-        "min_via_diameter": 0.15,
+        "min_via_annular_width": 0.05,
+        "min_via_diameter": 0.3,
         "solder_mask_to_copper_clearance": 0.0,
         "use_height_for_length_calcs": true
       },
