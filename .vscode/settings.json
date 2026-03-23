@@ -1,13 +1,11 @@
 {
     "C_Cpp.intelliSenseEngine": "disabled",
-    "mplab.clangd.arguments": [
-        "--compile-commands-dir=${workspaceFolder}/_build/selene/default"
-    ],
-    "mplab.clangd.path": "/nix/store/3vpwyxbfmaa1dq65iwz11x2dbjwh91bh-xc8-3.00/bin/xc8-clangd",
+    "mplab.clangd.path": "/nix/store/2mv61p7gbydsmxyllajnn66iz3bv29wn-xc8-3.10/bin/xc8-clangd",
     "memory-inspector.debugTypes": [
         "arm-debugger",
         "embedded-debug",
         "gdb",
         "mplab-core-da"
-    ]
+    ],
+    "mplab.clangd.compileCommandsDir": "${workspaceFolder}/_build/selene/default"
 }

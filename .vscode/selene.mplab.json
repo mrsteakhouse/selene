@@ -1,26 +1,5 @@
 {
-    "version": "1.8",
-    "configurations": [
-        {
-            "name": "default",
-            "id": "",
-            "device": "PIC18F16Q40",
-            "imageType": "application",
-            "imagePath": "build",
-            "toolProperties": "default-tool-base",
-            "tool": "PICkit 4",
-            "packs": [
-                {
-                    "name": "PIC18F-Q_DFP",
-                    "vendor": "Microchip",
-                    "version": "1.28.451"
-                }
-            ],
-            "fileSet": "default",
-            "toolchain": "toolchain XC8 3.00",
-            "userVariables": "default-uservariables"
-        }
-    ],
+    "version": "1.9",
     "propertyGroups": [
         {
             "name": "default-uservariables",
@@ -28,13 +7,11 @@
             "properties": {}
         },
         {
-            "name": "toolchain XC8 3.00",
+            "name": "toolchain XC8 3.10",
             "extend": "",
             "type": "toolchain",
-            "provider": "microchip.toolchains:xc8@3.00",
-            "properties": {
-                "XC8-config-global.gcc-opt-std": "-std=c99"
-            }
+            "provider": "microchip.toolchains:xc8@3.10",
+            "properties": {}
         },
         {
             "name": "default-tool-base",
@@ -55,6 +32,28 @@
                     "exclude": "**/(_build|out|cmake|.vscode)/**/*"
                 }
             ]
+        }
+    ],
+    "configurations": [
+        {
+            "name": "default",
+            "id": "",
+            "device": "PIC18F16Q40",
+            "imageType": "application",
+            "imagePath": "build",
+            "toolProperties": "default-tool-base",
+            "tool": "PICkit 4",
+            "packs": [
+                {
+                    "name": "PIC18F-Q_DFP",
+                    "version": "1.30.487",
+                    "vendor": "Microchip"
+                }
+            ],
+            "fileSet": "default",
+            "toolchain": "toolchain XC8 3.10",
+            "userVariables": "default-uservariables",
+            "includeLegacyMacros": true
         }
     ]
 }
