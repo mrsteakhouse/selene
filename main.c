@@ -34,32 +34,32 @@ typedef struct {
   uint8_t cathode;
 } LedMap;
 
-const RegisterOp PIN_1_TRIS = {.addr = &TRISC, .mask = 0b11101111};
-const RegisterOp PIN_1_LATCH = {.addr = &LATC, .mask = 1 << 4};
+const RegisterOp PIN_1_TRIS = {.addr = &TRISC, .mask = 0b11111011};
+const RegisterOp PIN_1_LATCH = {.addr = &LATC, .mask = 1 << 2};
 
-const RegisterOp PIN_2_TRIS = {.addr = &TRISC, .mask = 0b11110111};
-const RegisterOp PIN_2_LATCH = {.addr = &LATC, .mask = 1 << 3};
+const RegisterOp PIN_2_TRIS = {.addr = &TRISB, .mask = 0b11101111};
+const RegisterOp PIN_2_LATCH = {.addr = &LATB, .mask = 1 << 4};
 
-const RegisterOp PIN_3_TRIS = {.addr = &TRISC, .mask = 0b10111111};
-const RegisterOp PIN_3_LATCH = {.addr = &LATC, .mask = 1 << 6};
+const RegisterOp PIN_3_TRIS = {.addr = &TRISB, .mask = 0b11011111};
+const RegisterOp PIN_3_LATCH = {.addr = &LATB, .mask = 1 << 5};
 
-const RegisterOp PIN_4_TRIS = {.addr = &TRISC, .mask = 0b01111111};
-const RegisterOp PIN_4_LATCH = {.addr = &LATC, .mask = 1 << 7};
+const RegisterOp PIN_4_TRIS = {.addr = &TRISB, .mask = 0b10111111};
+const RegisterOp PIN_4_LATCH = {.addr = &LATB, .mask = 1 << 6};
 
 const RegisterOp PIN_5_TRIS = {.addr = &TRISB, .mask = 0b01111111};
 const RegisterOp PIN_5_LATCH = {.addr = &LATB, .mask = 1 << 7};
 
-const RegisterOp PIN_6_TRIS = {.addr = &TRISB, .mask = 0b10111111};
-const RegisterOp PIN_6_LATCH = {.addr = &LATB, .mask = 1 << 6};
+const RegisterOp PIN_6_TRIS = {.addr = &TRISC, .mask = 0b01111111};
+const RegisterOp PIN_6_LATCH = {.addr = &LATC, .mask = 1 << 7};
 
-const RegisterOp PIN_7_TRIS = {.addr = &TRISB, .mask = 0b11011111};
-const RegisterOp PIN_7_LATCH = {.addr = &LATB, .mask = 1 << 5};
+const RegisterOp PIN_7_TRIS = {.addr = &TRISC, .mask = 0b10111111};
+const RegisterOp PIN_7_LATCH = {.addr = &LATC, .mask = 1 << 6};
 
-const RegisterOp PIN_8_TRIS = {.addr = &TRISB, .mask = 0b11101111};
-const RegisterOp PIN_8_LATCH = {.addr = &LATB, .mask = 1 << 4};
+const RegisterOp PIN_8_TRIS = {.addr = &TRISC, .mask = 0b11110111};
+const RegisterOp PIN_8_LATCH = {.addr = &LATC, .mask = 1 << 3};
 
-const RegisterOp PIN_9_TRIS = {.addr = &TRISC, .mask = 0b11111011};
-const RegisterOp PIN_9_LATCH = {.addr = &LATC, .mask = 1 << 2};
+const RegisterOp PIN_9_TRIS = {.addr = &TRISC, .mask = 0b11101111};
+const RegisterOp PIN_9_LATCH = {.addr = &LATC, .mask = 1 << 4};
 
 const RegisterOp *const LATCHES[NUM_PINS] = {
     &PIN_1_LATCH, &PIN_2_LATCH, &PIN_3_LATCH, &PIN_4_LATCH, &PIN_5_LATCH,
@@ -77,7 +77,7 @@ const LedMap ledMap[NUM_LEDS] = {
     // {2, 5}, {5, 2}, {0, 7}, {7, 0}, {1, 8}, {8, 1}, {3, 6}, {6, 3}, {5, 4},
     // {2, 3}, {0, 5}, {5, 0}, {1, 7}, {7, 1}, {3, 8}, {8, 3}, {5, 6}, {6, 5},
     // {0, 3}, {3, 0}, {1, 5}, {5, 1}, {3, 7}, {7, 3}, {5, 8}, {8, 5}, {7, 6},
-    // {0, 1}, {1, 3}, {3, 1}, {3, 5}, {5, 3}, {5, 7}, {7, 5}, {7, 8}, {8, 7}};
+    // {0, 1}, {1, 3}, {3, 1}, {3, 5}, {5, 3}, {5, 7}, {7, 5}, {7, 8}, {8, 7}
     {6, 8}, {6, 7}, {4, 7}, {4, 5}, {2, 5}, {2, 3}, {0, 3}, {0, 1}, {8, 6},
     {4, 8}, {7, 4}, {2, 7}, {5, 2}, {0, 5}, {3, 0}, {1, 3}, {4, 6}, {8, 4},
     {2, 8}, {7, 2}, {0, 7}, {5, 0}, {1, 5}, {3, 1}, {6, 4}, {2, 6}, {8, 2},
@@ -85,7 +85,8 @@ const LedMap ledMap[NUM_LEDS] = {
     {1, 8}, {7, 1}, {3, 7}, {5, 3}, {4, 2}, {0, 4}, {6, 0}, {1, 6}, {8, 1},
     {3, 8}, {7, 3}, {5, 7}, {0, 2}, {4, 0}, {1, 4}, {6, 1}, {3, 6}, {8, 3},
     {5, 8}, {7, 5}, {2, 0}, {1, 2}, {4, 1}, {3, 4}, {6, 3}, {5, 6}, {8, 5},
-    {7, 8}, {1, 0}, {2, 1}, {3, 2}, {4, 3}, {5, 4}, {6, 5}, {7, 6}, {8, 7}};
+    {7, 8}, {1, 0}, {2, 1}, {3, 2}, {4, 3}, {5, 4}, {6, 5}, {7, 6}, {8, 7}
+  };
 
 volatile uint8_t numFrames = 1;
 volatile const Animation_t *currentAnim = &ALL_ON_ANIM;
