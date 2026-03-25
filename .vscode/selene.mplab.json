@@ -7,13 +7,11 @@
             "properties": {}
         },
         {
-            "name": "toolchain XC8 3.00",
+            "name": "toolchain XC8 3.10",
             "extend": "",
             "type": "toolchain",
-            "provider": "microchip.toolchains:xc8@3.00",
-            "properties": {
-                "XC8-config-global.gcc-opt-std": "-std=c99"
-            }
+            "provider": "microchip.toolchains:xc8@3.10",
+            "properties": {}
         },
         {
             "name": "default-tool-base",
@@ -48,12 +46,12 @@
             "packs": [
                 {
                     "name": "PIC18F-Q_DFP",
-                    "vendor": "Microchip",
-                    "version": "1.28.451"
+                    "version": "1.30.487",
+                    "vendor": "Microchip"
                 }
             ],
             "fileSet": "default",
-            "toolchain": "toolchain XC8 3.00",
+            "toolchain": "toolchain XC8 3.10",
             "userVariables": "default-uservariables",
             "includeLegacyMacros": true
         }
